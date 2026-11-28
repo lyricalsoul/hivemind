@@ -15,5 +15,7 @@ rsync -a --delete ./ renan@borealis:hivemind/ \
 
 *required half-life freehoun yaoi*
 
-![](.github/hl1.jpg)
-![](.github/hl2.jpg)
+<p>
+  <img src=".github/hl1.jpg" width="49%">
+  <img src=".github/hl2.jpg" width="49%">
+</p>
